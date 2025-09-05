@@ -1,0 +1,1698 @@
+{
+	"info": {
+		"_postman_id": "7891a07b-c2b6-4438-80bb-8a0b46a343c2",
+		"name": "pi_cliq",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "37659831"
+	},
+	"item": [
+		{
+			"name": "business",
+			"item": [
+				{
+					"name": "create permision for bus reg",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-slug-key",
+								"value": "picliqbusiness",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"abbby6000@gmail.com\",\r\n  \"phone\": \"+2349168746416\",\r\n  \"role\": \"staff\",\r\n  \"emailPermKey\": \"testing23@example.com\"\r\n  //\"slug\": \"picliqbusiness\"\r\n}\r\n\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}api/v1/business/create-perm",
+							"host": [
+								"{{base_url}}api"
+							],
+							"path": [
+								"v1",
+								"business",
+								"create-perm"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update bus reg perm",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "PATCH",
+						"header": [
+							{
+								"key": "x-slug-key",
+								"value": "picliqbusiness",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "/* {\r\n  \"name\": \"Demo School\",\r\n  \"phone\": \"+2348012345678\",\r\n  \"slug\": \"demo-school\",\r\n  \"website\": \"https://www.demoschool.com\"\r\n}\r\n */\r\n\r\n {\r\n  \"email\": \"abbby5050@gmail.com\"\r\n /*  \"phone\": \"+2349168746416\",\r\n  \"role\": \"business_owner\",\r\n  \"emailPermKey\": \"testing23@example.com\",\r\n  \"slug\": \"picliq\" */\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}api/v1/business/686791eb573778aa9df88cac/update-perm",
+							"host": [
+								"{{base_url}}api"
+							],
+							"path": [
+								"v1",
+								"business",
+								"686791eb573778aa9df88cac",
+								"update-perm"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "fetch all bus reg perms",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-slug-key",
+								"value": "picliqbusiness",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Demo School\",\r\n  \"phone\": \"+2348012345678\",\r\n  \"slug\": \"demo-school\",\r\n  \"website\": \"https://www.demoschool.com\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{base_url}}api/v1/business/fetch-perm",
+							"host": [
+								"{{base_url}}api"
+							],
+							"path": [
+								"v1",
+								"business",
+								"fetch-perm"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "fetch single bus reg perm",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-slug-key",
+								"value": "picliqbusiness",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Demo School\",\r\n  \"phone\": \"+2348012345678\",\r\n  \"slug\": \"demo-school\",\r\n  \"website\": \"https://www.demoschool.com\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{base_url}}api/v1/business/686767d038cd70e1edc2c911/fetch-perm",
+							"host": [
+								"{{base_url}}api"
+							],
+							"path": [
+								"v1",
+								"business",
+								"686767d038cd70e1edc2c911",
+								"fetch-perm"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete bus perm",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-slug-key",
+								"value": "picliqbusiness",
+								"type": "text"
+							}
+						]
+					},
+					"response": []
+				},
+				{
+					"name": "register business",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-slug-key",
+								"value": "picliqbusiness",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Pi Cliq Business\",\r\n    \"email\": \"abbby5050@gmail.com\",\r\n    \"phone\": \"+2349168746416\",\r\n    \"website\": \"www.mybus.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}api/v1/business/register",
+							"host": [
+								"{{base_url}}api"
+							],
+							"path": [
+								"v1",
+								"business",
+								"register"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "email",
+			"item": [
+				{
+					"name": "welcome",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-reg-permit",
+								"value": "090222222",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Demo School\",\r\n  \"email\": \"abbby5050@gmail.com\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}api/v1/emails/welcome",
+							"host": [
+								"{{base_url}}api"
+							],
+							"path": [
+								"v1",
+								"emails",
+								"welcome"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "files",
+			"item": [
+				{
+					"name": "upload file",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-reg-permit",
+								"value": "090222222",
+								"type": "text"
+							},
+							{
+								"key": "x-business-id",
+								"value": "",
+								"type": "text"
+							},
+							{
+								"key": "",
+								"value": "picliq",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"files\": \"ChatGPT_MySelf.png\",\r\n    \"isPublic\": true,\r\n    \"tags\": [\"passport\", \"profile\"]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}api/v1/files/upload",
+							"host": [
+								"{{base_url}}api"
+							],
+							"path": [
+								"v1",
+								"files",
+								"upload"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "authorization",
+			"item": [
+				{
+					"name": "role and permissions",
+					"item": [
+						{
+							"name": "business owner",
+							"item": [
+								{
+									"name": "create business owner perm",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "x-slug-key",
+												"value": "picliqbusiness",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"name\": \"Business Owner\",\r\n  \"permissions\": [\r\n    {\r\n      \"subject\": \"BusinessOwner\",\r\n      \"actions\": [\"create\", \"read\", \"update\"],\r\n      \"conditions\": {\r\n        \"_id\": \"${userId}\"\r\n      }\r\n    },\r\n    {\r\n      \"subject\": \"Customer\",\r\n      \"actions\": [\"create\", \"read\", \"update\", \"delete\", \"manage\"]\r\n    },\r\n    {\r\n      \"subject\": \"Staff\",\r\n      \"actions\": [\"create\", \"read\", \"update\", \"delete\", \"manage\"]\r\n    },\r\n    {\r\n      \"subject\": \"SystemSettings\",\r\n      \"actions\": [\"create\", \"read\", \"update\"]\r\n    },\r\n    {\r\n      \"subject\": \"File\",\r\n      \"actions\": [\"create\", \"read\", \"update\", \"delete\", \"manage\"]\r\n    },\r\n    \r\n    {\r\n      \"subject\": \"UserStatusHistory\",\r\n      \"actions\": [\"read\"]\r\n    },\r\n    \r\n    {\r\n      \"subject\": \"Business\",\r\n      \"actions\": [\"read\"]\r\n    }\r\n  ]\r\n}\r\n",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{base_url}}api/v1/roles",
+											"host": [
+												"{{base_url}}api"
+											],
+											"path": [
+												"v1",
+												"roles"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "update business owner perm",
+									"request": {
+										"method": "PATCH",
+										"header": [
+											{
+												"key": "x-slug-key",
+												"value": "picliqbusiness",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"name\": \"Business Owner\",\r\n  \"permissions\": [\r\n    {\r\n      \"subject\": \"BusinessOwner\",\r\n      \"actions\": [\"create\", \"read\", \"update\"],\r\n      \"conditions\": {\r\n        \"_id\": \"${userId}\"\r\n      }\r\n    },\r\n    {\r\n      \"subject\": \"Customer\",\r\n      \"actions\": [\"create\", \"read\", \"update\", \"delete\", \"manage\"]\r\n    },\r\n    {\r\n      \"subject\": \"Staff\",\r\n      \"actions\": [\"create\", \"read\", \"update\", \"delete\", \"manage\"]\r\n    },\r\n    {\r\n      \"subject\": \"SystemSettings\",\r\n      \"actions\": [\"create\", \"read\", \"update\"]\r\n    },\r\n    {\r\n      \"subject\": \"File\",\r\n      \"actions\": [\"create\", \"read\", \"update\", \"delete\", \"manage\"]\r\n    },\r\n    {\r\n      \"subject\": \"UserStatusHistory\",\r\n      \"actions\": [\"read\"]\r\n    },\r\n    \r\n    {\r\n      \"subject\": \"Business\",\r\n      \"actions\": [\"read\"]\r\n    }\r\n  ]\r\n}\r\n",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{base_url}}api/v1/roles/6897d40d14d928b835c14e0b",
+											"host": [
+												"{{base_url}}api"
+											],
+											"path": [
+												"v1",
+												"roles",
+												"6897d40d14d928b835c14e0b"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "admin",
+							"item": [
+								{
+									"name": "create admin perm",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "x-slug-key",
+												"value": "picliqbusiness",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"name\": \"Admin\",\r\n  \"permissions\": [\r\n    {\r\n      \"subject\": \"all\",\r\n      \"actions\": [\"manage\"]\r\n    }\r\n  ]\r\n}\r\n",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{base_url}}api/v1/roles",
+											"host": [
+												"{{base_url}}api"
+											],
+											"path": [
+												"v1",
+												"roles"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "update admin perm",
+									"request": {
+										"method": "PATCH",
+										"header": [
+											{
+												"key": "x-slug-key",
+												"value": "picliqbusiness",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"name\": \"Admin\",\r\n  \"permissions\": [\r\n    {\r\n      \"subject\": \"all\",\r\n      \"actions\": [\"manage\"]\r\n    }\r\n  ]\r\n}\r\n",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{base_url}}api/v1/roles/6897d51914d928b835c14e13",
+											"host": [
+												"{{base_url}}api"
+											],
+											"path": [
+												"v1",
+												"roles",
+												"6897d51914d928b835c14e13"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "staff",
+							"item": [
+								{
+									"name": "create staff perm",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "x-slug-key",
+												"value": "picliqbusiness",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"name\": \"Staff\",\r\n  \"permissions\": [\r\n    {\r\n      \"subject\": \"Customer\",\r\n      \"actions\": [\"create\", \"read\", \"update\"]\r\n    },\r\n    {\r\n      \"subject\": \"Staff\",\r\n      \"actions\": [\"read\", \"update\"],\r\n      \"conditions\": {\r\n        \"_id\": \"${userId}\"\r\n      }\r\n    },\r\n    {\r\n      \"subject\": \"File\",\r\n      \"actions\": [\"create\", \"read\", \"update\", \"delete\"]\r\n    }\r\n  ]\r\n}\r\n",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{base_url}}api/v1/roles",
+											"host": [
+												"{{base_url}}api"
+											],
+											"path": [
+												"v1",
+												"roles"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "customer",
+							"item": [
+								{
+									"name": "create customer perm",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "x-slug-key",
+												"value": "picliqbusiness",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"name\": \"Customer\",\r\n  \"permissions\": [\r\n    {\r\n      \"subject\": \"Customer\",\r\n      \"actions\": [\"read\", \"update\"],\r\n      \"conditions\": {\r\n        \"_id\": \"${userId}\"\r\n      }\r\n    },\r\n    {\r\n      \"subject\": \"File\",\r\n      \"actions\": [\"create\", \"read\"]\r\n    },\r\n    {\r\n    \"subject\": \"Staff\",\r\n    \"actions\": [\"read\"]\r\n    }\r\n  ]\r\n}\r\n",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{base_url}}api/v1/roles",
+											"host": [
+												"{{base_url}}api"
+											],
+											"path": [
+												"v1",
+												"roles"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "manager",
+							"item": [
+								{
+									"name": "create manager perm",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "x-slug-key",
+												"value": "picliqbusiness",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\r\n  \"name\": \"Manager\",\r\n  \"permissions\": [\r\n    {\r\n      \"subject\": \"BusinessOwner\",\r\n      \"actions\": [\"read\"]\r\n       \r\n    },\r\n    {\r\n      \"subject\": \"Customer\",\r\n      \"actions\": [\"create\", \"read\", \"update\"]\r\n    },\r\n    {\r\n      \"subject\": \"Staff\",\r\n      \"actions\": [\"create\", \"read\", \"update\"]\r\n    },\r\n    {\r\n      \"subject\": \"File\",\r\n      \"actions\": [\"create\", \"read\", \"update\", \"delete\", \"manage\"]\r\n    },\r\n    {\r\n      \"subject\": \"UserStatusHistory\",\r\n      \"actions\": [\"read\"]\r\n    },\r\n    \r\n    {\r\n      \"subject\": \"Business\",\r\n      \"actions\": [\"read\"]\r\n    }\r\n  ]\r\n}\r\n",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{base_url}}api/v1/roles",
+											"host": [
+												"{{base_url}}api"
+											],
+											"path": [
+												"v1",
+												"roles"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "get single role",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"name\": \"Staff\",\r\n  \"permissions\": [\r\n    {\r\n      \"subject\": \"Customer\",\r\n      \"actions\": [\"create\", \"read\", \"update\"]\r\n    },\r\n    {\r\n      \"subject\": \"Staff\",\r\n      \"actions\": [\"read\", \"update\"],\r\n      \"conditions\": {\r\n        \"_id\": \"${userId}\"\r\n      }\r\n    },\r\n    {\r\n      \"subject\": \"File\",\r\n      \"actions\": [\"create\", \"read\", \"update\", \"delete\"]\r\n    }\r\n  ]\r\n}\r\n"
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/roles/6897d51914d928b835c14e13",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"roles",
+										"6897d51914d928b835c14e13"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "fetch all roles",
+							"request": {
+								"method": "GET",
+								"header": []
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "authentication",
+			"item": [
+				{
+					"name": "registration",
+					"item": [
+						{
+							"name": "register business owner",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"firstName\": \"Tijani\",\r\n  \"surname\": \"Mubarakah\",\r\n  \"middleName\": \"A.\",\r\n  \"email\": \"abbby5050@gmail.com\",\r\n  \"phone\": \"+2348012345678\",\r\n  \"password\": \"Business@5050\",\r\n  //\"address\": \"A1 50, Olooyo Market, House\",\r\n  \"address\": {\r\n  \"street\": \"42 Banana Island Road\",\r\n  \"city\": \"Lagos\",\r\n  \"state\": \"Lagos\",\r\n  \"postalCode\": \"101233\",\r\n  \"country\": \"Nigeria\"\r\n},\r\n  \"bio\": \"Passionate entrepreneur and business strategist.\",\r\n  \"gender\": \"male\",\r\n  \"timezone\": \"Africa/Lagos\",\r\n  \"preferredLanguage\": \"en\",\r\n  \"notificationPreferences\": {\r\n    \"email\": true,\r\n    \"sms\": true,\r\n    \"push\": true\r\n  },\r\n // \"passkey\": \"746416-CUSTOMER-121447\",\r\n  \"businessProfile\": {\r\n    \"companyName\": \"TechSavvy Solutions\",\r\n    \"businessType\": \"company\",\r\n    \"taxId\": \"TX-4538901\",\r\n    \"location\": \"Victoria Island\",\r\n    \"contactDetails\": {\r\n      \"companyPhone\": \"+2349168746416\",\r\n      \"companyEmail\": \"info@techsavvy.com\",\r\n      \"companyAddress\": \"456 Innovation Drive, Lagos, Lagos, 100002, Nigeria\"\r\n    },\r\n    \"description\": \"We provide cutting-edge software and consulting services for SMEs.\",\r\n    \"logoUrl\": \"https://example.com/logo.png\",\r\n    \"verificationDocs\": [\r\n      \"https://example.com/documents/cac_certificate.pdf\",\r\n      \"https://example.com/documents/tax_clearance.pdf\"\r\n    ],\r\n    \"serviceCategories\": [\r\n      \"Software Development\",\r\n      \"Business Consulting\"\r\n    ],\r\n    \"businessHours\": {\r\n      \"monday\": { \"start\": \"08:00\", \"end\": \"17:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"tuesday\": { \"start\": \"08:00\", \"end\": \"17:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"wednesday\": { \"start\": \"08:00\", \"end\": \"17:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"thursday\": { \"start\": \"08:00\", \"end\": \"17:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"friday\": { \"start\": \"08:00\", \"end\": \"17:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"saturday\": { \"start\": \"10:00\", \"end\": \"14:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"sunday\": { \"start\": \"\", \"end\": \"\", \"isWorking\": false, \"isOpen\": false }\r\n    }\r\n  },\r\n  \"verificationStatus\": \"pending\",\r\n  \"staffLimit\": 5,\r\n  \"subscriptionPlan\": \"free\",\r\n  \"subscriptionExpiry\": \"2025-12-31T23:59:59.000Z\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/register",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"register"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "register customer",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"firstName\": \"Amina\",\r\n  \"surname\": \"Yusuf\",\r\n  \"email\": \"abbby5040@gmail.com\",\r\n  \"phone\": \"+2348012345678\",\r\n  \"password\": \"StrongPass@123\",\r\n  \"gender\": \"female\",\r\n  \"dateOfBirth\": \"1995-08-05\",\r\n // \"address\": \"123 Zaria Road, Kano\",\r\n \"address\": {\r\n  \"street\": \"42 Banana Island Road\",\r\n  \"city\": \"Lagos\",\r\n  \"state\": \"Lagos\",\r\n  \"postalCode\": \"101233\",\r\n  \"country\": \"Nigeria\"\r\n},\r\n // \"passkey\": \"746416-CUSTOMER-121447\",\r\n  \"customerProfile\": {\r\n    \"preferences\": {\r\n      \"preferredStaff\": [\"64dbaebf82b08f88b5f5a1a2\", \"64dbaec482b08f88b5f5a1a3\"],\r\n      \"preferredServices\": [\"Henna Design\", \"Halal Spa\"],\r\n      \"notificationPreferences\": {\r\n        \"bookingReminders\": true,\r\n        \"promotions\": false,\r\n        \"appointmentChanges\": true\r\n      }\r\n    },\r\n    \"notes\": \"Prefers female-only staff and halal-certified products.\",\r\n    \"loyaltyPoints\": 120,\r\n    \"membershipLevel\": \"premium\"\r\n  },\r\n  \"bookings\": [\r\n    {\r\n      \"service\": \"64dbc02a82b08f88b5f5a1b9\",\r\n      \"staff\": \"64dbc03482b08f88b5f5a1bb\",\r\n      \"business\": \"64dbc04082b08f88b5f5a1c0\",\r\n      \"dateTime\": \"2025-08-10T14:00:00Z\",\r\n      \"duration\": 60,\r\n      \"status\": \"confirmed\",\r\n      \"paymentStatus\": \"paid\",\r\n      \"notes\": \"Henna appointment before Eid celebration\"\r\n    }\r\n  ],\r\n  \"paymentMethods\": [\r\n    {\r\n      \"type\": \"credit_card\",\r\n      \"details\": {\r\n        \"cardHolder\": \"Amina Yusuf\",\r\n        \"last4\": \"1234\",\r\n        \"brand\": \"Visa\"\r\n      },\r\n      \"isDefault\": true\r\n    }\r\n  ]\r\n}\r\n\r\n\r\n\r\n/* {\r\n  \"firstName\": \"Amina\",\r\n  \"surname\": \"Abdullahi\",\r\n  \"middleName\": \"Zainab\",\r\n  \"email\":  \"abbby5020@gmail.com\",\r\n  \"phone\": \"+2347012345678\",\r\n  \"dateOfBirth\": \"1997-03-10T00:00:00.000Z\",\r\n  \"address\": {\r\n    \"street\": \"No. 14 Gwarinpa Street\",\r\n    \"city\": \"Abuja\",\r\n    \"state\": \"FCT\",\r\n    \"postalCode\": \"900108\",\r\n    \"country\": \"Nigeria\"\r\n  },\r\n  \"password\": \"Business@5050\",\r\n  \"passkey\": \"746416-CUSTOMER-223427\",\r\n  \"bio\": \"Loyal customer who prefers weekend appointments.\",\r\n  \"timezone\": \"Africa/Lagos\",\r\n  \"preferredLanguage\": \"en\",\r\n  \"notificationPreferences\": {\r\n    \"email\": true,\r\n    \"sms\": true,\r\n    \"push\": false\r\n  },\r\n  \"customerProfile\": {\r\n    \"preferences\": {\r\n      \"preferredStaff\": [\"64d3ec4df5a9ae4cbe3c1111\"],\r\n      \"preferredServices\": [\"Hair Styling\", \"Facial\"],\r\n      \"notificationPreferences\": {\r\n        \"bookingReminders\": true,\r\n        \"promotions\": true,\r\n        \"appointmentChanges\": true\r\n      }\r\n    },\r\n    \"notes\": \"Prefers female staff and always books early.\",\r\n    \"loyaltyPoints\": 250,\r\n    \"membershipLevel\": \"premium\"\r\n  },\r\n  \"bookings\": [],\r\n  \"paymentMethods\": [\r\n    {\r\n      \"type\": \"credit_card\",\r\n      \"details\": {\r\n        \"cardNumber\": \"**** **** **** 1234\",\r\n        \"expiry\": \"12/27\",\r\n        \"holderName\": \"Amina Abdullahi\"\r\n      },\r\n      \"isDefault\": true\r\n    }\r\n  ]\r\n}\r\n */",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/register",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"register"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "register staff",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"firstName\": \"Jane\",\r\n  \"surname\": \"Doe\",\r\n  \"email\": \"abbby5020@gmail.com\",\r\n  \"phone\": \"+2348012345678\",\r\n  \"password\": \"StrongPass123!\",\r\n  \"gender\": \"female\",\r\n  \"dateOfBirth\": \"1990-05-20\",\r\n // \"address\": \"123 Staff Street\",\r\n \"address\": {\r\n  \"street\": \"42 Banana Island Road\",\r\n  \"city\": \"Lagos\",\r\n  \"state\": \"Lagos\",\r\n  \"postalCode\": \"101233\",\r\n  \"country\": \"Nigeria\"\r\n},\r\n // \"passkey\": \"746416-STAFF-121447\",\r\n  \"bio\": \"Professional hair stylist with 10+ years of experience.\",\r\n  \"timezone\": \"Africa/Lagos\",\r\n  \"preferredLanguage\": \"en\",\r\n  \"notificationPreferences\": {\r\n    \"email\": true,\r\n    \"sms\": false,\r\n    \"push\": true\r\n  },\r\n  \"staffProfile\": {\r\n    \"position\": \"Hair Stylist\",\r\n    \"qualifications\": [\r\n      {\r\n        \"name\": \"Hairdressing Certificate\",\r\n        \"institution\": \"Beauty Academy\",\r\n        \"year\": 2015\r\n      }\r\n    ],\r\n    \"skills\": [\"Hair Styling\", \"Hair Coloring\", \"Shampooing\"],\r\n    \"workSchedule\": {\r\n      \"monday\": { \"start\": \"09:00\", \"end\": \"17:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"tuesday\": { \"start\": \"09:00\", \"end\": \"17:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"wednesday\": { \"start\": \"09:00\", \"end\": \"17:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"thursday\": { \"start\": \"09:00\", \"end\": \"17:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"friday\": { \"start\": \"09:00\", \"end\": \"17:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"saturday\": { \"start\": \"10:00\", \"end\": \"14:00\", \"isWorking\": true, \"isOpen\": true },\r\n      \"sunday\": { \"start\": \"\", \"end\": \"\", \"isWorking\": false, \"isOpen\": false }\r\n    },\r\n    \"breakTimes\": [\r\n      {\r\n        \"start\": \"12:00\",\r\n        \"end\": \"12:30\",\r\n        \"days\": [\"monday\", \"tuesday\", \"wednesday\", \"thursday\", \"friday\"]\r\n      }\r\n    ],\r\n    \"timeOff\": [\r\n      {\r\n        \"startDate\": \"2025-08-20\",\r\n        \"endDate\": \"2025-08-22\",\r\n        \"reason\": \"Personal leave\",\r\n        \"status\": \"pending\"\r\n      }\r\n    ],\r\n    \"hourlyRate\": 50,\r\n    \"commissionRate\": 10,\r\n    \"isAcceptingAppointments\": true\r\n  },\r\n \"permissions\": [\r\n  \"manage_bookings\",\r\n  \"manage_services\"\r\n],\r\n  \"assignedServices\": [\r\n    \"64f8f8d7e4a7b7f4b89a0a11\",\r\n    \"64f8f8d7e4a7b7f4b89a0a12\"\r\n  ],\r\n  \"assignedLocations\": [\"Main Salon\", \"VIP Room\"],\r\n  \"performanceMetrics\": {\r\n    \"totalAppointments\": 150,\r\n    \"completedAppointments\": 140,\r\n    \"cancellationRate\": 5,\r\n    \"averageRating\": 4.7\r\n  },\r\n  \"reportsTo\": \"64f8f8d7e4a7b7f4b89a0a10\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/register",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"register"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "verify account",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/verify-account/c448b5ea61c500fd4e2d1ee1f22c80b21facf127167f6e3977d3d6b4d9f7f99a?role=staff",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"verify-account",
+										"c448b5ea61c500fd4e2d1ee1f22c80b21facf127167f6e3977d3d6b4d9f7f99a"
+									],
+									"query": [
+										{
+											"key": "role",
+											"value": "staff"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "register admin",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"firstName\": \"Ibrahim\",\r\n  \"surname\": \"Tijani\",\r\n  \"middleName\": \"Abidemi\",\r\n  \"email\": \"abbby1000@gmail.com\",\r\n  \"phone\": \"+2348160328233\",\r\n  \"password\": \"Admin@5050\",\r\n  //\"address\": \"A1 50, Olooyo Market, House\",\r\n  \"address\": {\r\n  \"street\": \"42 Banana Island Road\",\r\n  \"city\": \"Lagos\",\r\n  \"state\": \"Lagos\",\r\n  \"postalCode\": \"101233\",\r\n  \"country\": \"Nigeria\"\r\n},\r\n  \"bio\": \"Passionate entrepreneur and business strategist.\",\r\n  \"gender\": \"male\",\r\n  \"passkey\": \"070369533282020\"\r\n} \r\n\r\n\r\n/* \r\n{\r\n  \"firstName\": \"Ibrahim\",\r\n  \"surname\": \"Tijani\",\r\n  \"middleName\": \"Abidemi\",\r\n  \"email\": \"ibrahim.tijani@example.com\",\r\n  \"phone\": \"+2348012345678\",\r\n  \"password\": \"StrongPassw0rd!\",\r\n  \"gender\": \"Male\",\r\n  \"address\": {\r\n    \"street\": \"42 Banana Island Road\",\r\n    \"city\": \"Lagos\",\r\n    \"state\": \"Lagos\",\r\n    \"postalCode\": \"101233\",\r\n    \"country\": \"Nigeria\"\r\n  },\r\n  \"passkey\": \"070369533282020\",\r\n  \"bio\": \"Passionate about building scalable systems and improving user experience.\",\r\n  \"timezone\": \"Africa/Lagos\",\r\n  \"preferredLanguage\": \"en\",\r\n  \"notificationPreferences\": {\r\n    \"email\": true,\r\n    \"sms\": false,\r\n    \"push\": true\r\n  }\r\n}\r\n */",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/admins/register",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"admins",
+										"register"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "login & logout",
+					"item": [
+						{
+							"name": "login admin",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\": \"abbby5050@gmail.com\",\r\n    \"password\": \"Business@5050\",\r\n    \"rememberMe\": \"true\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/login",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"login"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "login user",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\": \"abbby5050@gmail.com\",\r\n    \"password\": \"Business@5050\",\r\n    \"rememberMe\": \"true\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/login",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"login"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "logout",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n   \r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/logout",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"logout"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "logout admin",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"email\": \"abbby1000@gmail.com\",\r\n    \"password\": \"Business@5050\",\r\n    \"rememberMe\": \"true\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/admins/logout",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"admins",
+										"logout"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "users",
+					"item": [
+						{
+							"name": "fetch users",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/users?page=2&limit=20",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"users"
+									],
+									"query": [
+										{
+											"key": "page",
+											"value": "2"
+										},
+										{
+											"key": "limit",
+											"value": "20"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "fetch user by id",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"userRole\": \"customer\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/users/68973c45e5a162a937406072",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"users",
+										"68973c45e5a162a937406072"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "update customer user",
+							"request": {
+								"method": "PATCH",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"userRole\": \"customer\",\r\n    \"firstName\": \"Abidemi\",\r\n    \"surname\": \"eniola\",\r\n    \"email\": \"abbby5040@gmail.com\",\r\n    \"phone\": \"+2348012345678\",\r\n    \"dateOfBirth\": \"23/04/2004\",\r\n    \"gender\": \"male\",\r\n    \"customerProfile\": {\r\n        \"preferences\": {\r\n            \"notificationPreferences\": {\r\n                \"bookingReminders\": true,\r\n                \"promotions\": false,\r\n                \"appointmentChanges\": true\r\n            },\r\n            \"preferredStaff\": [\r\n                \"64dbaebf82b08f88b5f5a1a2\",\r\n                \"64dbaec482b08f88b5f5a1a3\"\r\n            ],\r\n            \"preferredServices\": [\r\n                \"Henna Design\",\r\n                \"Halal Spa\"\r\n            ]\r\n        }\r\n    }\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/users/68973c45e5a162a937406072",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"users",
+										"68973c45e5a162a937406072"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "update business owner user",
+							"request": {
+								"method": "PATCH",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"userRole\": \"business_owner\",\r\n            \"address\": {\r\n                \"street\": \"42 Banana Island Road\",\r\n                \"city\": \"Abuja\",\r\n                \"state\": \"Lagos\",\r\n                \"postalCode\": \"101233\",\r\n                \"country\": \"Nigeria\"\r\n            },\r\n            \"notificationPreferences\": {\r\n                \"email\": true,\r\n                \"sms\": true,\r\n                \"push\": true\r\n            },\r\n            \"businessProfile\": {\r\n                \"contactDetails\": {\r\n                    \"companyPhone\": \"+2349168746416\",\r\n                    \"companyEmail\": \"info@techsavvy.com\",\r\n                   \"companyAddress\": {\r\n                \"street\": \"456 Innovation Drive\",\r\n                \"city\": \"Lagos\",\r\n                \"state\": \"Lagos\",\r\n                \"postalCode\": \"100002\",\r\n                \"country\": \"Nigeria\"\r\n            }\r\n                },\r\n                \"businessHours\": {\r\n                    \"monday\": {\r\n                        \"start\": \"19:00\",\r\n                        \"end\": \"15:00\",\r\n                        \"isWorking\": true,\r\n                        \"isOpen\": true\r\n                    },\r\n                    \"tuesday\": {\r\n                        \"start\": \"08:00\",\r\n                        \"end\": \"17:00\",\r\n                        \"isWorking\": false,\r\n                        \"isOpen\": false\r\n                    },\r\n                    \"wednesday\": {\r\n                        \"start\": \"08:00\",\r\n                        \"end\": \"19:00\",\r\n                        \"isWorking\": true,\r\n                        \"isOpen\": true\r\n                    },\r\n                    \"thursday\": {\r\n                        \"start\": \"08:00\",\r\n                        \"end\": \"17:00\",\r\n                        \"isWorking\": true,\r\n                        \"isOpen\": true\r\n                    },\r\n                    \"friday\": {\r\n                        \"start\": \"08:00\",\r\n                        \"end\": \"17:00\",\r\n                        \"isWorking\": true,\r\n                        \"isOpen\": true\r\n                    },\r\n                    \"saturday\": {\r\n                        \"start\": \"10:00\",\r\n                        \"end\": \"14:00\",\r\n                        \"isWorking\": true,\r\n                        \"isOpen\": true\r\n                    },\r\n                    \"sunday\": {\r\n                        \"start\": \"\",\r\n                        \"end\": \"\",\r\n                        \"isWorking\": false,\r\n                        \"isOpen\": false\r\n                    }\r\n                },\r\n                \"companyName\": \"TiaTech SOLUTIONS\",\r\n                \"businessType\": \"company\",\r\n                \"taxId\": \"TX-4538901\",\r\n                \"location\": \"VICTORIA ISLAND\",\r\n                \"description\": \"We Provide Cutting-edge Software And Consulting Services For Smes.\",\r\n                \"logoUrl\": \"https://example.com/logo.png\",\r\n                \"verificationDocs\": [\r\n                    \"https://example.com/documents/cac_certificate.pdf\",\r\n                    \"https://example.com/documents/tax_clearance.pdf\"\r\n                ],\r\n                \"serviceCategories\": [\r\n                    \"Software Development\",\r\n                    \"Business Consulting\"\r\n                ]\r\n            },\r\n            \"firstName\": \"Ibrahim\",\r\n            \"surname\": \"MUBARAKAH\",\r\n            \"middleName\": \"A.\",\r\n            \"email\": \"abbby5050@gmail.com\",\r\n            \"phone\": \"+2348012345678\",\r\n            \"gender\": \"male\",\r\n            \"role\": [\r\n                \"business_owner\"\r\n            ],\r\n            \"bio\": \"Passionate entrepreneur and business strategist.\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/users/68973c27e5a162a937406064",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"users",
+										"68973c27e5a162a937406064"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "update staff user",
+							"request": {
+								"method": "PATCH",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"userRole\": \"staff\",\r\n            \"address\": {\r\n                \"street\": \"42 Banana Island Road\",\r\n                \"city\": \"Lagos\",\r\n                \"state\": \"Lagos\",\r\n                \"postalCode\": \"101233\",\r\n                \"country\": \"Nigeria\"\r\n            },\r\n            \"notificationPreferences\": {\r\n                \"email\": true,\r\n                \"sms\": true,\r\n                \"push\": true\r\n            },\r\n            \"staffProfile\": {\r\n                \"workSchedule\": {\r\n                    \"monday\": {\r\n                        \"start\": \"09:00\",\r\n                        \"end\": \"17:00\",\r\n                        \"isWorking\": true,\r\n                        \"isOpen\": true\r\n                    },\r\n                    \"tuesday\": {\r\n                        \"start\": \"09:00\",\r\n                        \"end\": \"17:00\",\r\n                        \"isWorking\": true,\r\n                        \"isOpen\": true\r\n                    },\r\n                    \"wednesday\": {\r\n                        \"start\": \"09:00\",\r\n                        \"end\": \"17:00\",\r\n                        \"isWorking\": true,\r\n                        \"isOpen\": true\r\n                    },\r\n                    \"thursday\": {\r\n                        \"start\": \"09:00\",\r\n                        \"end\": \"17:00\",\r\n                        \"isWorking\": true,\r\n                        \"isOpen\": true\r\n                    },\r\n                    \"friday\": {\r\n                        \"start\": \"09:00\",\r\n                        \"end\": \"17:00\",\r\n                        \"isWorking\": true,\r\n                        \"isOpen\": true\r\n                    },\r\n                    \"saturday\": {\r\n                        \"start\": \"10:00\",\r\n                        \"end\": \"14:00\",\r\n                        \"isWorking\": true,\r\n                        \"isOpen\": true\r\n                    },\r\n                    \"sunday\": {\r\n                        \"start\": \"\",\r\n                        \"end\": \"\",\r\n                        \"isWorking\": false,\r\n                        \"isOpen\": false\r\n                    }\r\n                },\r\n                \"position\": \"Hair Stylist\",\r\n                \"qualifications\": [\r\n                    {\r\n                        \"name\": \"Hairdressing Certificate\",\r\n                        \"institution\": \"Beauty Academy\",\r\n                        \"year\": 2015,\r\n                        \"_id\": \"68973cede5a162a93740608f\",\r\n                        \"id\": \"68973cede5a162a93740608f\"\r\n                    }\r\n                ],\r\n                \"skills\": [\r\n                    \"Hair Styling\",\r\n                    \"Hair Coloring\",\r\n                    \"Shampooing\"\r\n                ],\r\n                \"breakTimes\": [\r\n                    {\r\n                        \"start\": \"12:00\",\r\n                        \"end\": \"12:30\",\r\n                        \"days\": [\r\n                            \"monday\",\r\n                            \"tuesday\",\r\n                            \"wednesday\",\r\n                            \"thursday\",\r\n                            \"friday\"\r\n                        ],\r\n                        \"_id\": \"68973cede5a162a937406090\",\r\n                        \"id\": \"68973cede5a162a937406090\"\r\n                    }\r\n                ],\r\n                \"timeOff\": [\r\n                    {\r\n                        \"startDate\": \"2025-08-20T00:00:00.000Z\",\r\n                        \"endDate\": \"2025-08-22T00:00:00.000Z\",\r\n                        \"reason\": \"Personal leave\",\r\n                        \"status\": \"pending\",\r\n                        \"_id\": \"68973cede5a162a937406091\",\r\n                        \"id\": \"68973cede5a162a937406091\"\r\n                    }\r\n                ],\r\n                \"hourlyRate\": 50,\r\n                \"commissionRate\": 10,\r\n                \"isAcceptingAppointments\": true\r\n            },\r\n            \"bio\": \"Motivstional entrepreneur and business strategist.\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/users/68973cede5a162a93740608e",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"users",
+										"68973cede5a162a93740608e"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "delete user",
+							"request": {
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"userRole\": \"customer\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/users/68973c45e5a162a937406072",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"users",
+										"68973c45e5a162a937406072"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "admin user",
+					"item": [
+						{
+							"name": "fetch admin users",
+							"request": {
+								"method": "GET",
+								"header": []
+							},
+							"response": []
+						},
+						{
+							"name": "fetch single admin user",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness  x-slug-key",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{base_url}}api/v1/auth/admins/6897403ddfe99916a6983e07",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"auth",
+										"admins",
+										"6897403ddfe99916a6983e07"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "settings",
+			"item": [
+				{
+					"name": "app settings",
+					"item": [
+						{
+							"name": "create app settings",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"settingsName\": \"Default_Settings\",\r\n  \"appName\": \"PiCliq\",\r\n  \"appVersion\": \"1.0.0\",\r\n  \"isMaintenanceMode\": false,\r\n  \"timezone\": \"America/New_York\",\r\n  \"defaultLocale\": \"en-US\",\r\n  \"features\": {\r\n    \"multiTenancy\": true,\r\n    \"analyticsDashboard\": true,\r\n    \"multiLanguageSupport\": false,\r\n    \"darkMode\": true\r\n  },\r\n  \"authentication\": {\r\n    \"requireEmailVerification\": true,\r\n    \"requirePhoneVerification\": false,\r\n    \"allowSocialLogin\": true,\r\n    \"allowPassKey\": true,\r\n    \"sessionTimeoutMinutes\": 60,\r\n    \"failedLoginAttempts\": 5,\r\n    \"accountLockoutMinutes\": 30,\r\n    \"passwordPolicy\": {\r\n      \"minLength\": 10,\r\n      \"requireUppercase\": true,\r\n      \"requireNumber\": true,\r\n      \"requireSpecialChar\": true\r\n    }\r\n  },\r\n  \"notifications\": {\r\n    \"emailNotifications\": {\r\n      \"enabled\": true,\r\n      \"fromEmail\": \"noreply@businesshub.com\",\r\n      \"fromName\": \"BusinessHub System\"\r\n    },\r\n    \"pushNotifications\": {\r\n      \"enabled\": true\r\n    },\r\n    \"smsNotifications\": {\r\n      \"enabled\": false,\r\n      \"provider\": \"twilio\"\r\n    }\r\n  },\r\n  \"fileStorage\": {\r\n    \"maxUploadSizeMB\": 25,\r\n    \"allowedFileTypes\": [\"jpg\", \"png\", \"pdf\", \"docx\", \"xlsx\"],\r\n    \"storageProvider\": \"aws\"\r\n  },\r\n  \"security\": {\r\n    \"requireHTTPS\": true,\r\n    \"enableCSP\": true,\r\n    \"enableHSTS\": true,\r\n    \"cookieSecure\": true\r\n  },\r\n  \"apiSettings\": {\r\n    \"rateLimit\": {\r\n      \"enabled\": true,\r\n      \"windowMs\": 900000, // 15 minutes\r\n      \"maxRequests\": 250\r\n    },\r\n    \"enableSwagger\": false\r\n  },\r\n  \"auditLog\": {\r\n    \"enabled\": true,\r\n    \"retentionDays\": 180\r\n  }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/app-settings",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"app-settings"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "fetch all app settings",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"settingsName\": \"Default_Settings\",\r\n  \"appName\": \"PiCliq\",\r\n  \"appVersion\": \"1.0.0\",\r\n  \"isMaintenanceMode\": false,\r\n  \"timezone\": \"America/New_York\",\r\n  \"defaultLocale\": \"en-US\",\r\n  \"features\": {\r\n    \"multiTenancy\": true,\r\n    \"analyticsDashboard\": true,\r\n    \"multiLanguageSupport\": false,\r\n    \"darkMode\": true\r\n  },\r\n  \"authentication\": {\r\n    \"requireEmailVerification\": true,\r\n    \"requirePhoneVerification\": false,\r\n    \"allowSocialLogin\": true,\r\n    \"allowPassKey\": true,\r\n    \"sessionTimeoutMinutes\": 60,\r\n    \"failedLoginAttempts\": 5,\r\n    \"accountLockoutMinutes\": 30,\r\n    \"passwordPolicy\": {\r\n      \"minLength\": 10,\r\n      \"requireUppercase\": true,\r\n      \"requireNumber\": true,\r\n      \"requireSpecialChar\": true\r\n    }\r\n  },\r\n  \"notifications\": {\r\n    \"emailNotifications\": {\r\n      \"enabled\": true,\r\n      \"fromEmail\": \"noreply@businesshub.com\",\r\n      \"fromName\": \"BusinessHub System\"\r\n    },\r\n    \"pushNotifications\": {\r\n      \"enabled\": true\r\n    },\r\n    \"smsNotifications\": {\r\n      \"enabled\": false,\r\n      \"provider\": \"twilio\"\r\n    }\r\n  },\r\n  \"fileStorage\": {\r\n    \"maxUploadSizeMB\": 25,\r\n    \"allowedFileTypes\": [\"jpg\", \"png\", \"pdf\", \"docx\", \"xlsx\"],\r\n    \"storageProvider\": \"aws\"\r\n  },\r\n  \"security\": {\r\n    \"requireHTTPS\": true,\r\n    \"enableCSP\": true,\r\n    \"enableHSTS\": true,\r\n    \"cookieSecure\": true\r\n  },\r\n  \"apiSettings\": {\r\n    \"rateLimit\": {\r\n      \"enabled\": true,\r\n      \"windowMs\": 900000, // 15 minutes\r\n      \"maxRequests\": 250\r\n    },\r\n    \"enableSwagger\": false\r\n  },\r\n  \"auditLog\": {\r\n    \"enabled\": true,\r\n    \"retentionDays\": 180\r\n  }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/app-settings",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"app-settings"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "get app settings by id",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}api/v1/app-settings/68896cc6c802a2d03fb22119?x-slug-key=picliqbusiness",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"app-settings",
+										"68896cc6c802a2d03fb22119"
+									],
+									"query": [
+										{
+											"key": "x-slug-key",
+											"value": "picliqbusiness"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "get app settings by name",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/app-settings/name/DEFAULT_SETTINGS",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"app-settings",
+										"name",
+										"DEFAULT_SETTINGS"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "update app settings",
+							"request": {
+								"method": "PATCH",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"settingsName\": \"Default_Settings\",\r\n  \"appName\": \"PiCliq\",\r\n  \"appVersion\": \"1.0.0\",\r\n  \"isMaintenanceMode\": false,\r\n  \"timezone\": \"America/New_York\",\r\n  \"defaultLocale\": \"en-US\",\r\n  \"features\": {\r\n    \"multiTenancy\": true,\r\n    \"analyticsDashboard\": true,\r\n    \"multiLanguageSupport\": false,\r\n    \"darkMode\": true\r\n  },\r\n  \"authentication\": {\r\n    \"requireEmailVerification\": true,\r\n    \"requirePhoneVerification\": false,\r\n    \"allowSocialLogin\": true,\r\n    \"allowPassKey\": true,\r\n    \"sessionTimeoutMinutes\": 60,\r\n    \"failedLoginAttempts\": 5,\r\n    \"accountLockoutMinutes\": 30,\r\n    \"passwordPolicy\": {\r\n      \"minLength\": 10,\r\n      \"requireUppercase\": true,\r\n      \"requireNumber\": true,\r\n      \"requireSpecialChar\": true\r\n    }\r\n  },\r\n  \"notifications\": {\r\n    \"emailNotifications\": {\r\n      \"enabled\": true,\r\n      \"fromEmail\": \"noreply@businesshub.com\",\r\n      \"fromName\": \"BusinessHub System\"\r\n    },\r\n    \"pushNotifications\": {\r\n      \"enabled\": true\r\n    },\r\n    \"smsNotifications\": {\r\n      \"enabled\": false,\r\n      \"provider\": \"twilio\"\r\n    }\r\n  },\r\n  \"fileStorage\": {\r\n    \"maxUploadSizeMB\": 25,\r\n    \"allowedFileTypes\": [\"jpg\", \"png\", \"pdf\", \"docx\", \"xlsx\"],\r\n    \"storageProvider\": \"aws\"\r\n  },\r\n  \"security\": {\r\n    \"requireHTTPS\": true,\r\n    \"enableCSP\": true,\r\n    \"enableHSTS\": true,\r\n    \"cookieSecure\": true\r\n  },\r\n  \"apiSettings\": {\r\n    \"rateLimit\": {\r\n      \"enabled\": true,\r\n      \"windowMs\": 900000, // 15 minutes\r\n      \"maxRequests\": 250\r\n    },\r\n    \"enableSwagger\": false\r\n  },\r\n  \"auditLog\": {\r\n    \"enabled\": true,\r\n    \"retentionDays\": 180\r\n  }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/app-settings/68896cc6c802a2d03fb22119",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"app-settings",
+										"68896cc6c802a2d03fb22119"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "delete app settings",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "{{base_url}}api/v1/app-settings/688956eefc64a8451712884f?x-slug-key=picliqbusiness",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"app-settings",
+										"688956eefc64a8451712884f"
+									],
+									"query": [
+										{
+											"key": "x-slug-key",
+											"value": "picliqbusiness"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "system settings",
+					"item": [
+						{
+							"name": "create system settings",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"isActive\": true,\r\n  \"isMaintenanceMode\": false,\r\n  \"allowSelfDeletion\": false,\r\n  \"timezone\": \"America/New_York\",\r\n  \"locale\": \"en-US\",\r\n  \"features\": {\r\n    \"analyticsDashboard\": true,\r\n    \"multiLanguageSupport\": true,\r\n    \"darkMode\": true\r\n  },\r\n  \"authentication\": {\r\n    \"requireEmailVerification\": true,\r\n    \"requirePhoneVerification\": false,\r\n    \"allowSocialLogin\": true,\r\n    \"allowPassKey\": true,\r\n    \"sessionTimeoutMinutes\": 30,\r\n    \"failedLoginAttempts\": 5,\r\n    \"accountLockoutMinutes\": 15,\r\n    \"passwordPolicy\": {\r\n      \"minLength\": 12,\r\n      \"requireUppercase\": true,\r\n      \"requireNumber\": true,\r\n      \"requireSpecialChar\": true\r\n    }\r\n  },\r\n  \"notifications\": {\r\n    \"emailNotifications\": {\r\n      \"enabled\": true,\r\n      \"fromEmail\": \"noreply@company.com\",\r\n      \"fromName\": \"ACME Corp\"\r\n    },\r\n    \"pushNotifications\": {\r\n      \"enabled\": true\r\n    },\r\n    \"smsNotifications\": {\r\n      \"enabled\": true,\r\n      \"provider\": \"twilio\"\r\n    }\r\n  },\r\n  \"fileStorage\": {\r\n    \"maxUploadSizeMB\": 50,\r\n    \"allowedFileTypes\": [\"jpg\", \"png\", \"pdf\", \"docx\"],\r\n    \"storageProvider\": \"aws\"\r\n  },\r\n  \"branding\": {\r\n    \"companyName\": \"ACME Corporation\",\r\n    \"logoUrl\": \"https://cdn.acme.com/logo.png\",\r\n    \"primaryColor\": \"#3b82f6\",\r\n    \"secondaryColor\": \"#10b981\",\r\n    \"customCSS\": \".btn-primary { background: #3b82f6; }\"\r\n  },\r\n  \"security\": {\r\n    \"requireHTTPS\": true,\r\n    \"enableCSP\": true,\r\n    \"enableHSTS\": true,\r\n    \"cookieSecure\": true\r\n  },\r\n  \"apiSettings\": {\r\n    \"rateLimit\": {\r\n      \"enabled\": true,\r\n      \"windowMs\": 60000,\r\n      \"maxRequests\": 100\r\n    }\r\n  },\r\n  \"auditLog\": {\r\n    \"enabled\": true,\r\n    \"retentionDays\": 90\r\n  },\r\n  \"integrations\": {\r\n    \"paymentGateway\": {\r\n      \"provider\": \"stripe\",\r\n      \"apiKey\": \"sk_test_1234567890\"\r\n    },\r\n    \"analytics\": {\r\n      \"googleAnalyticsId\": \"UA-123456-1\"\r\n    }\r\n  },\r\n  \"customSettings\": {\r\n    \"featureFlags\": {\r\n      \"newDashboard\": true,\r\n      \"experimentalAPI\": false\r\n    }\r\n  }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/system-settings/",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"system-settings",
+										""
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "update system settings",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "PATCH",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"isActive\": true,\r\n  \"isMaintenanceMode\": false,\r\n  \"allowSelfDeletion\": false,\r\n  \"timezone\": \"America/New_York\",\r\n  \"locale\": \"en-US\",\r\n  \"features\": {\r\n    \"analyticsDashboard\": true,\r\n    \"multiLanguageSupport\": true,\r\n    \"darkMode\": true\r\n  },\r\n  \"authentication\": {\r\n    \"requireEmailVerification\": true,\r\n    \"requirePhoneVerification\": false,\r\n    \"allowSocialLogin\": true,\r\n    \"allowPassKey\": true,\r\n    \"sessionTimeoutMinutes\": 30,\r\n    \"failedLoginAttempts\": 5,\r\n    \"accountLockoutMinutes\": 15,\r\n    \"passwordPolicy\": {\r\n      \"minLength\": 12,\r\n      \"requireUppercase\": true,\r\n      \"requireNumber\": true,\r\n      \"requireSpecialChar\": true\r\n    }\r\n  },\r\n  \"notifications\": {\r\n    \"emailNotifications\": {\r\n      \"enabled\": true,\r\n      \"fromEmail\": \"noreply@company.com\",\r\n      \"fromName\": \"ACME Corp\"\r\n    },\r\n    \"pushNotifications\": {\r\n      \"enabled\": true\r\n    },\r\n    \"smsNotifications\": {\r\n      \"enabled\": true,\r\n      \"provider\": \"twilio\"\r\n    }\r\n  },\r\n  \"fileStorage\": {\r\n    \"maxUploadSizeMB\": 50,\r\n    \"allowedFileTypes\": [\"jpg\", \"png\", \"pdf\", \"docx\"],\r\n    \"storageProvider\": \"aws\"\r\n  },\r\n  \"branding\": {\r\n    \"companyName\": \"ACME Corporation\",\r\n    \"logoUrl\": \"https://cdn.acme.com/logo.png\",\r\n    \"primaryColor\": \"#3b82f6\",\r\n    \"secondaryColor\": \"#10b981\",\r\n    \"customCSS\": \".btn-primary { background: #3b82f6; }\"\r\n  },\r\n  \"security\": {\r\n    \"requireHTTPS\": true,\r\n    \"enableCSP\": true,\r\n    \"enableHSTS\": true,\r\n    \"cookieSecure\": true\r\n  },\r\n  \"apiSettings\": {\r\n    \"rateLimit\": {\r\n      \"enabled\": true,\r\n      \"windowMs\": 60000,\r\n      \"maxRequests\": 100\r\n    }\r\n  },\r\n  \"auditLog\": {\r\n    \"enabled\": true,\r\n    \"retentionDays\": 90\r\n  },\r\n  \"integrations\": {\r\n    \"paymentGateway\": {\r\n      \"provider\": \"stripe\",\r\n      \"apiKey\": \"sk_test_1234567890\"\r\n    },\r\n    \"analytics\": {\r\n      \"googleAnalyticsId\": \"UA-123456-1\"\r\n    }\r\n  },\r\n  \"customSettings\": {\r\n    \"featureFlags\": {\r\n      \"newDashboard\": true,\r\n      \"experimentalAPI\": false\r\n    }\r\n  }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/system-settings/688ac330d4573b417ce6b95a",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"system-settings",
+										"688ac330d4573b417ce6b95a"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "get all system settings",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"isActive\": true,\r\n  \"isMaintenanceMode\": false,\r\n  \"allowSelfDeletion\": false,\r\n  \"timezone\": \"America/New_York\",\r\n  \"locale\": \"en-US\",\r\n  \"features\": {\r\n    \"analyticsDashboard\": true,\r\n    \"multiLanguageSupport\": true,\r\n    \"darkMode\": true\r\n  },\r\n  \"authentication\": {\r\n    \"requireEmailVerification\": true,\r\n    \"requirePhoneVerification\": false,\r\n    \"allowSocialLogin\": true,\r\n    \"allowPassKey\": true,\r\n    \"sessionTimeoutMinutes\": 30,\r\n    \"failedLoginAttempts\": 5,\r\n    \"accountLockoutMinutes\": 15,\r\n    \"passwordPolicy\": {\r\n      \"minLength\": 12,\r\n      \"requireUppercase\": true,\r\n      \"requireNumber\": true,\r\n      \"requireSpecialChar\": true\r\n    }\r\n  },\r\n  \"notifications\": {\r\n    \"emailNotifications\": {\r\n      \"enabled\": true,\r\n      \"fromEmail\": \"noreply@company.com\",\r\n      \"fromName\": \"ACME Corp\"\r\n    },\r\n    \"pushNotifications\": {\r\n      \"enabled\": true\r\n    },\r\n    \"smsNotifications\": {\r\n      \"enabled\": true,\r\n      \"provider\": \"twilio\"\r\n    }\r\n  },\r\n  \"fileStorage\": {\r\n    \"maxUploadSizeMB\": 50,\r\n    \"allowedFileTypes\": [\"jpg\", \"png\", \"pdf\", \"docx\"],\r\n    \"storageProvider\": \"aws\"\r\n  },\r\n  \"branding\": {\r\n    \"companyName\": \"ACME Corporation\",\r\n    \"logoUrl\": \"https://cdn.acme.com/logo.png\",\r\n    \"primaryColor\": \"#3b82f6\",\r\n    \"secondaryColor\": \"#10b981\",\r\n    \"customCSS\": \".btn-primary { background: #3b82f6; }\"\r\n  },\r\n  \"security\": {\r\n    \"requireHTTPS\": true,\r\n    \"enableCSP\": true,\r\n    \"enableHSTS\": true,\r\n    \"cookieSecure\": true\r\n  },\r\n  \"apiSettings\": {\r\n    \"rateLimit\": {\r\n      \"enabled\": true,\r\n      \"windowMs\": 60000,\r\n      \"maxRequests\": 100\r\n    }\r\n  },\r\n  \"auditLog\": {\r\n    \"enabled\": true,\r\n    \"retentionDays\": 90\r\n  },\r\n  \"integrations\": {\r\n    \"paymentGateway\": {\r\n      \"provider\": \"stripe\",\r\n      \"apiKey\": \"sk_test_1234567890\"\r\n    },\r\n    \"analytics\": {\r\n      \"googleAnalyticsId\": \"UA-123456-1\"\r\n    }\r\n  },\r\n  \"customSettings\": {\r\n    \"featureFlags\": {\r\n      \"newDashboard\": true,\r\n      \"experimentalAPI\": false\r\n    }\r\n  }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/system-settings",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"system-settings"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "get single system settings",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"isActive\": true,\r\n  \"isMaintenanceMode\": false,\r\n  \"allowSelfDeletion\": false,\r\n  \"timezone\": \"America/New_York\",\r\n  \"locale\": \"en-US\",\r\n  \"features\": {\r\n    \"analyticsDashboard\": true,\r\n    \"multiLanguageSupport\": true,\r\n    \"darkMode\": true\r\n  },\r\n  \"authentication\": {\r\n    \"requireEmailVerification\": true,\r\n    \"requirePhoneVerification\": false,\r\n    \"allowSocialLogin\": true,\r\n    \"allowPassKey\": true,\r\n    \"sessionTimeoutMinutes\": 30,\r\n    \"failedLoginAttempts\": 5,\r\n    \"accountLockoutMinutes\": 15,\r\n    \"passwordPolicy\": {\r\n      \"minLength\": 12,\r\n      \"requireUppercase\": true,\r\n      \"requireNumber\": true,\r\n      \"requireSpecialChar\": true\r\n    }\r\n  },\r\n  \"notifications\": {\r\n    \"emailNotifications\": {\r\n      \"enabled\": true,\r\n      \"fromEmail\": \"noreply@company.com\",\r\n      \"fromName\": \"ACME Corp\"\r\n    },\r\n    \"pushNotifications\": {\r\n      \"enabled\": true\r\n    },\r\n    \"smsNotifications\": {\r\n      \"enabled\": true,\r\n      \"provider\": \"twilio\"\r\n    }\r\n  },\r\n  \"fileStorage\": {\r\n    \"maxUploadSizeMB\": 50,\r\n    \"allowedFileTypes\": [\"jpg\", \"png\", \"pdf\", \"docx\"],\r\n    \"storageProvider\": \"aws\"\r\n  },\r\n  \"branding\": {\r\n    \"companyName\": \"ACME Corporation\",\r\n    \"logoUrl\": \"https://cdn.acme.com/logo.png\",\r\n    \"primaryColor\": \"#3b82f6\",\r\n    \"secondaryColor\": \"#10b981\",\r\n    \"customCSS\": \".btn-primary { background: #3b82f6; }\"\r\n  },\r\n  \"security\": {\r\n    \"requireHTTPS\": true,\r\n    \"enableCSP\": true,\r\n    \"enableHSTS\": true,\r\n    \"cookieSecure\": true\r\n  },\r\n  \"apiSettings\": {\r\n    \"rateLimit\": {\r\n      \"enabled\": true,\r\n      \"windowMs\": 60000,\r\n      \"maxRequests\": 100\r\n    }\r\n  },\r\n  \"auditLog\": {\r\n    \"enabled\": true,\r\n    \"retentionDays\": 90\r\n  },\r\n  \"integrations\": {\r\n    \"paymentGateway\": {\r\n      \"provider\": \"stripe\",\r\n      \"apiKey\": \"sk_test_1234567890\"\r\n    },\r\n    \"analytics\": {\r\n      \"googleAnalyticsId\": \"UA-123456-1\"\r\n    }\r\n  },\r\n  \"customSettings\": {\r\n    \"featureFlags\": {\r\n      \"newDashboard\": true,\r\n      \"experimentalAPI\": false\r\n    }\r\n  }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/system-settings/688ac330d4573b417ce6b95a",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"system-settings",
+										"688ac330d4573b417ce6b95a"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "delete system settings",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "x-slug-key",
+										"value": "picliqbusiness",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"isActive\": true,\r\n  \"isMaintenanceMode\": false,\r\n  \"allowSelfDeletion\": false,\r\n  \"timezone\": \"America/New_York\",\r\n  \"locale\": \"en-US\",\r\n  \"features\": {\r\n    \"analyticsDashboard\": true,\r\n    \"multiLanguageSupport\": true,\r\n    \"darkMode\": true\r\n  },\r\n  \"authentication\": {\r\n    \"requireEmailVerification\": true,\r\n    \"requirePhoneVerification\": false,\r\n    \"allowSocialLogin\": true,\r\n    \"allowPassKey\": true,\r\n    \"sessionTimeoutMinutes\": 30,\r\n    \"failedLoginAttempts\": 5,\r\n    \"accountLockoutMinutes\": 15,\r\n    \"passwordPolicy\": {\r\n      \"minLength\": 12,\r\n      \"requireUppercase\": true,\r\n      \"requireNumber\": true,\r\n      \"requireSpecialChar\": true\r\n    }\r\n  },\r\n  \"notifications\": {\r\n    \"emailNotifications\": {\r\n      \"enabled\": true,\r\n      \"fromEmail\": \"noreply@company.com\",\r\n      \"fromName\": \"ACME Corp\"\r\n    },\r\n    \"pushNotifications\": {\r\n      \"enabled\": true\r\n    },\r\n    \"smsNotifications\": {\r\n      \"enabled\": true,\r\n      \"provider\": \"twilio\"\r\n    }\r\n  },\r\n  \"fileStorage\": {\r\n    \"maxUploadSizeMB\": 50,\r\n    \"allowedFileTypes\": [\"jpg\", \"png\", \"pdf\", \"docx\"],\r\n    \"storageProvider\": \"aws\"\r\n  },\r\n  \"branding\": {\r\n    \"companyName\": \"ACME Corporation\",\r\n    \"logoUrl\": \"https://cdn.acme.com/logo.png\",\r\n    \"primaryColor\": \"#3b82f6\",\r\n    \"secondaryColor\": \"#10b981\",\r\n    \"customCSS\": \".btn-primary { background: #3b82f6; }\"\r\n  },\r\n  \"security\": {\r\n    \"requireHTTPS\": true,\r\n    \"enableCSP\": true,\r\n    \"enableHSTS\": true,\r\n    \"cookieSecure\": true\r\n  },\r\n  \"apiSettings\": {\r\n    \"rateLimit\": {\r\n      \"enabled\": true,\r\n      \"windowMs\": 60000,\r\n      \"maxRequests\": 100\r\n    }\r\n  },\r\n  \"auditLog\": {\r\n    \"enabled\": true,\r\n    \"retentionDays\": 90\r\n  },\r\n  \"integrations\": {\r\n    \"paymentGateway\": {\r\n      \"provider\": \"stripe\",\r\n      \"apiKey\": \"sk_test_1234567890\"\r\n    },\r\n    \"analytics\": {\r\n      \"googleAnalyticsId\": \"UA-123456-1\"\r\n    }\r\n  },\r\n  \"customSettings\": {\r\n    \"featureFlags\": {\r\n      \"newDashboard\": true,\r\n      \"experimentalAPI\": false\r\n    }\r\n  }\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}api/v1/system-settings/688ab85a82c91876e00bd73a",
+									"host": [
+										"{{base_url}}api"
+									],
+									"path": [
+										"v1",
+										"system-settings",
+										"688ab85a82c91876e00bd73a"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "debugging",
+			"item": [
+				{
+					"name": "test redis",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-slug-key",
+								"value": "picliqbusiness",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Demo School\",\r\n  \"phone\": \"+2348012345678\",\r\n  \"slug\": \"demo-school\",\r\n  \"website\": \"https://www.demoschool.com\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{base_url}}api/v1/debugs/test-redis",
+							"host": [
+								"{{base_url}}api"
+							],
+							"path": [
+								"v1",
+								"debugs",
+								"test-redis"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "test casl perm method",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-slug-key",
+								"value": "picliqbusiness",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Demo School\",\r\n  \"phone\": \"+2348012345678\",\r\n  \"slug\": \"demo-school\",\r\n  \"website\": \"https://www.demoschool.com\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{base_url}}api/v1/debugs/test-casl-perm-method",
+							"host": [
+								"{{base_url}}api"
+							],
+							"path": [
+								"v1",
+								"debugs",
+								"test-casl-perm-method"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "test casl ability",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

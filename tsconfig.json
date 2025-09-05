@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "dist",
+    "baseUrl": "./src",
+    "paths": {
+      "@/*": ["*"]
+    },
+    "typeRoots": [
+      "./node_modules/@types",
+      "./src/types",
+      "/src/types/express.d.ts"
+    ],
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "types": [
+      "node",
+      "jest" 
+    ]
+  },
+  "include": [
+    "src/**/*",
+    "__tests__/**/*",
+    "tests/**/*",
+    "src/types/**/*.d.ts",
+    "scripts/**/*",
+    "__tests__", "../../backups/new/registration/WhatsApp.controller copy.ts", "../../backups/new/registration/WhatsAppTestingBotChatSimulation.controller copy.ts", "../../backups/new/registration/WhatsAppTest.controller copy.ts",
+  ],
+  "exclude": ["node_modules", "dist", "build"]
+}
+
+
